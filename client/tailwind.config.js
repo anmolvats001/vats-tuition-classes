@@ -12,8 +12,8 @@ export default {
         crimson: "#991B1B"
       },
       fontFamily: {
-        serif: ['"Newsreader"', "Georgia", "serif"],
-        sans: ['"IBM Plex Sans"', "system-ui", "sans-serif"]
+        serif: ['"Libre Baskerville"', "Georgia", "serif"],
+        sans: ['"Source Sans 3"', "system-ui", "sans-serif"]
       }
     }
   },

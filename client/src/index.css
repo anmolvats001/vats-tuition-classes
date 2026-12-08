@@ -6,11 +6,11 @@
   body {
     background-color: #FAF9F6;
     color: #111111;
-    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-family: "Source Sans 3", system-ui, sans-serif;
   }
 
   h1, h2, h3, h4 {
-    font-family: "Newsreader", Georgia, serif;
+    font-family: "Libre Baskerville", Georgia, serif;
   }
 }
 
